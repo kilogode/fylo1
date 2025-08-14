@@ -1,0 +1,342 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+:root{
+    --Navy-850_intro-and-email-sign-up-background: hsl(217, 28%, 15%);
+    --Navy-900_main-background: hsl(218, 28%, 13%);
+    --Navy-950_footer-background: hsl(216, 53%, 9%);
+    --Navy-800_testimonials-background: hsl(219, 30%, 18%);
+    --Teal-200_inside-call-to-action-gradient: hsl(176, 68%, 64%);
+    --Cyan-500_inside-call-to-action-gradient: hsl(198, 60%, 50%);
+    --Red-500_error: hsl(0, 100%, 63%);
+    --White: hsl(0, 0%, 100%);
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: block;
+    padding: 0;
+    margin: 0;
+    background: var(--Navy-900_main-background);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+.hero{
+    background-color: var(--Navy-850_intro-and-email-sign-up-background);
+    padding: 30px;
+    background-image: url(./images/bg-curvy-desktop.svg) ;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 70rem;   
+}
+
+.top-hero{
+    display: flex;
+    height: 50px;
+    margin: 30px 50px 100px 30px;
+    justify-content: space-between;
+    padding: 0 10px 0 0;
+}
+
+.nav-bar > ul {
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    gap: 30px;
+    color: var(--White);
+    font-family: 'Raleway';
+    font-size: 14px;
+    margin-top: 15px;
+    width: 300px;
+}
+
+.nav-bar li{
+    align-items: center;
+
+}
+
+.nav-bar a {
+    color: var(--White);
+    list-style: none;
+    text-decoration: none;
+}
+
+.nav-bar a:hover{
+    text-decoration: underline;
+    font-weight: 700;
+}
+
+
+.hero-main{
+    margin: 0 auto ;
+    width: 800px;
+    height: 900px;
+    text-align: center;
+    margin-bottom: 6rem;
+}
+
+.hero-text{
+    margin: 30px auto 40px;   
+    height: 250px;
+    width: 750px;
+    text-align: center;
+}
+
+.hero-text > h1{
+    font-size: 2.5rem;
+    font-family: 'Raleway';
+    color: var(--White);
+    margin-bottom: 30px;
+}
+
+.hero-text > p{
+    color: var(--White);
+    font-family: 'Raleway';
+    font-size: 1.3rem;
+    width: 700px;
+    text-align: center;
+    margin: 10px auto -20px;
+    letter-spacing: 1.5px;
+    line-height: 30px;
+}
+
+.hero-main > button{
+    width: 340px;
+    height: 60px;
+    margin-top: -20px;
+    border-radius: 50px;
+    border: none;
+    background-color: var(--Teal-200_inside-call-to-action-gradient);
+    color: var(--White);
+    font-size: 1rem;
+    font-family: 'Raleway';
+}
+
+.features{
+    background-color: var(--Navy-900_main-background);
+    padding: 4rem;
+   
+}
+
+.features-content{
+    width: 62rem;
+    height: 40rem;
+    margin: -40px auto;
+    padding: 40px 30px 40px 100px;
+    font-family: 'Raleway';
+    display: flex;
+    gap: 100px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    align-content: space-evenly;   
+}
+
+.box{
+    align-items: center;
+    text-align: center;
+    width: 310px;
+}
+
+.box h2{
+    margin-top: 30px;
+    margin-bottom: 10px;
+    color: var(--White);
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.box p{
+    color: var(--White);
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.5;
+    letter-spacing: 0.3px;
+    width: 320px;
+    margin-top: 20px;
+}
+
+.features-converse{
+    margin-top: 100px;
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    justify-content: space-evenly;
+    
+}
+
+.stay-productive{
+    
+    width: 600px;
+    height: 200px;
+    color: var(--White);
+    display: block;
+    align-items: center;
+    padding: 4rem;
+    align-content: space-evenly;
+    font-family: 'Raleway';
+}
+
+.stay-productive h2, p{
+    
+}
+
+.stay-productive h2{
+    margin-bottom: 2rem;
+    width: 300px;
+    font-size: 36px;
+}
+
+.stay-productive p{
+
+    margin-bottom: 2rem;
+    font-size: 18px;
+    line-height: 1.8;   
+}
+
+.testimonial-box{
+    margin-top: 4rem;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 50px;
+    margin-bottom: 400px;   
+}
+
+.testimonial-box .box{
+    
+    width: 400px;
+    height: 250px;
+    text-align: start;
+    padding-left: 50px;
+    padding: 10px;
+    background: var(--Navy-800_testimonials-background);
+    border-radius: 10px;
+}
+
+#box-content{
+    padding-left: 20px;
+}
+
+#box-content h2{
+    font-family: 'Raleway';
+    font-size: 18px;
+    line-height: 1.5;
+    font-weight: 400;
+}
+
+
+#profile{
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.profile-right{
+    padding-left: 20px;
+    text-align: start;
+    color: white;   
+}
+
+.profile-right .name{
+    font-family: 'Raleway';
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.profile-right .office{
+    font-size: 10px;
+    font-weight: 4;
+    font-family: 'Open Sans';
+}
+
+#profile img{
+    height: 30px;
+    border-radius: 50%;
+}
+
+#get-started{
+
+    text-align: center;
+    background: var(--Navy-800_testimonials-background);
+    width: 900px;
+    height: 280px;
+    margin: 0 auto;
+    padding: 30px;
+    color: white;
+    border-radius: 20px;
+    margin-top: -400px;
+
+    
+}
+
+.get-started-content{
+    
+    padding-top: 20px;
+}
+
+#get-started h1{
+
+    margin-bottom: 20px;
+    
+}
+
+#get-started p{
+
+    
+    margin-bottom: 30px;
+    text-align: center;
+    font-size: 16px;
+    width: 800px;
+    align-self: center;
+    margin : 0 auto;
+    font-family: 'Raleway';
+    line-height: 1.5;
+    
+}
+
+#input-area{
+    
+    justify-content: center;
+    justify-content: space-between;
+    gap: 2rem;
+    width: 800px;
+    margin-left: 100px;
+    margin: 0 auto;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+#input-area input{
+    width: 565px;
+    height: 50px;
+    border: none;
+    border-radius: 50px;
+}
+
+#input-area button{
+    margin-left: 30px;
+    width: 200px;
+    height: 50px;
+    margin-top: -20px;
+    border-radius: 50px;
+    border: none;
+    background-color: var(--Teal-200_inside-call-to-action-gradient);
+    color: var(--White);
+    font-size: 1rem;
+    font-family: 'Raleway';
+    font-weight: 500;
+}
+
+#footer{
+    background: var(--Navy-950_footer-background);
+}
